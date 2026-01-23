@@ -42,8 +42,8 @@ export const authOptions: NextAuthOptions = {
 
         return true;
       } catch (err) {
-        console.error("Sign-in error:", err);
-        return false;
+        console.error("Sign-in DB error:", err);
+        return true;
       }
     },
 
