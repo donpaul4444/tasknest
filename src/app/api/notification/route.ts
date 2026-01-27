@@ -17,9 +17,10 @@ export async function POST(req: NextRequest) {
   try {
     await connectToDB();
 
-    const session = (await getServerSession(
-      authOptions
-    )) as CustomSession | null;
+  const session = (await getServerSession({
+      req,
+      ...authOptions,
+    })) as CustomSession | null;
 
     if (!session || !session.user || !session.user._id) {
       return NextResponse.json({ message: "Unauthorized" }, { status: 401 });
