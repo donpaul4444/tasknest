@@ -50,14 +50,7 @@ TaskNest follows a modular and scalable architecture:
 
 ---
 
-## 📷 Screenshots
 
-(Add screenshots here)
-
-Example:
-![Dashboard Screenshot](./screenshots/dashboard.png)
-
----
 
 ## ⚙️ Installation
 
